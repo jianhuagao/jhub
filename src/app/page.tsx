@@ -4,19 +4,19 @@ import Image from 'next/image';
 const config = [
   {
     name: 'Taurus',
-    href: 'https://taurus.jhub.space',
+    href: 'https://taurus.989842.xyz',
     desc: 'Free open source Tailwind CSS component library',
     tags: ['react', 'nextjs', 'component-lib', 'tailwindcss']
   },
   {
     name: 'Libran',
-    href: 'https://libran.jhub.space',
+    href: 'https://libran.989842.xyz',
     desc: 'Libran is a Next.js and TaurusUI website example in TypeScript.',
     tags: ['react', 'nextjs', 'design', 'tailwindcss']
   },
   {
     name: 'Balance',
-    href: 'https://balance.jhub.space',
+    href: 'https://balance.989842.xyz',
     desc: 'Balance Intelligence.',
     tags: ['react', 'nextjs', 'tailwindcss']
   }
